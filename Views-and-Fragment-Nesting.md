@@ -24,8 +24,8 @@ All layouts are styled by CSS loaded in the main container: index.html. Some HTM
     project/idea.html -- <div><div row>[{{card.suggester}}] + <article>[views/project/info.html]
     project/info.html -- <div row> -- project definition panels -- used in project/idea.html
     project/issues.html -- <p>list of project issues on GitHub -- used in development.html  
-    project/preview.html -- <section> -- project image, developed in {{card.city}}
-    project/project.html (not to be confused with pages/[project.htm]) -- <article> all project page content except header and footer
+    project/preview.html -- <section> -- project image + developed in {{card.city}}
+    project/project.html (not to be confused with pages/[project.htm]) -- <article> [project/preview.html] + [project/socialbadges.html] + [project/info.html] + [project/development.html] -- all project page content except header and footer
     project/socialbadges.html -- <div container-fluid><div row><section> -- project badges used in both project page (esp. this markup), and project card
     project/techandhelp.html -- <section>[{{card.platform}}] + [{{card.active}} -- needs JS to link to online product, if any] + [{{card.techstack}}] + [views/project/issues.html] -- used in project card in the hub
 
