@@ -8,7 +8,9 @@ Visually there three layouts:
 
 All layouts are styled by CSS loaded in the main container: index.html. Some HTML fragments are reused among the three layouts. To help with targeting styling in different layouts each is wrapped in a div with unique class: .OK-hub-wrapper for Projects Hub, or OK-project-page-wrapper for Project Page and for Idea Page.
 
+Fragments chart:
 
+https://cloud.githubusercontent.com/assets/10410203/6930687/229bd056-d7cb-11e4-9dc2-b8f78c3c99f5.png
 
 
     [index.html] -- main container (links to CSS and Javascript)
