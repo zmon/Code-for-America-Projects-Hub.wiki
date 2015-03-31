@@ -20,4 +20,12 @@ All layouts are styled by CSS loaded in the main container: index.html. Some HTM
                     static/cfahub.html
 
     map/[Filter.html] -- filters panel in the hub
-    map/[Sort.html] -- filter results and sort control
+    map/[Sort.html] -- filter results and sort projects control in the hub
+
+    project/[contributers.html] -- list of contributors to the project
+    project/[description.html] -- project title, subtitle,  
+    project/
+    project/
+    project/
+    project/
+    project/  
