@@ -12,6 +12,7 @@ Fragments chart:
 
 https://cloud.githubusercontent.com/assets/10410203/6930687/229bd056-d7cb-11e4-9dc2-b8f78c3c99f5.png
 
+Fragment confusing text description. You will be safer looking at the chart in the link above.
 
     [index.html] -- main container (links to CSS and Javascript)
 
