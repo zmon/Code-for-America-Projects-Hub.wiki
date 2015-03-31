@@ -10,14 +10,9 @@ All layouts are styled by CSS loaded in the main container: index.html. Some HTM
 
     [index.html] -- main container (has links to CSS, and loads Javascript)
 
-    pages/[hub.htm] -- main container for Projects Hub fragments (has div.OK-hub-wrapper) 
+    pages/[hub.htm] -- <div.OK-hub-wrapper> <header> + <div for select project banner> + <div for filters [map/Filter.html]> + <div for sorting[map/Sort.html]> + <div for project card and idea articles> <project card article contains divs with [project/preview.html] + [project/description.html] + [project/socialbadges.html] + [project/techandhelp.html] + [project/contributers.html]>, <idea article contains [project/preview.html] + [{{card.title}}] + [{{card.subtitle}} + [{{card.category}}] + [{{card.goals}} + [{{card.suggester}}] >   -- main container for Projects Hub fragments 
 
-
-    pages/[project.htm] -- main container for Project Card [?], Project Page and Idea Page (has div.OK-project-page-wrapper)
-          contains: 
-                    project/header.html
-                    projecttype
-                    static/cfahub.html
+    pages/[project.htm] (not to be confused with project/project.html -- consider renaming?) -- <div.OK-project-page-wrapper  ng-controller="projectCtrl"> [project/header.html -- page header] + [projecttype] + [static/cfahub.html -- page footer] -- main container for Project Page and Idea Page
 
     map/[Filter.html] -- filters panel in the hub
     map/[Sort.html] -- filter results and sort projects control in the hub
