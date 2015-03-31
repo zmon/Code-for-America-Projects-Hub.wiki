@@ -1,7 +1,7 @@
 Projects Hub is a singe page web app. Fragments of HTML is pulled in Javascript (Angular) views. 
 This page describes views and fragments nesting.
 
-Visually there three layouts: 
+There are three functional layouts in the hub: 
 - Projects Hub (filtered and sorted card view of projects and ideas)
 - Project Page (details of project definition and progress)
 - Idea page (details of ideas for project, the same layout as Project Page with minor modifications)
@@ -13,7 +13,7 @@ Fragments diagram:
 https://cloud.githubusercontent.com/assets/10410203/6930687/229bd056-d7cb-11e4-9dc2-b8f78c3c99f5.png
 
 Fragment confusing text description is below. 
-You will be safer looking at the diagram in the link above.
+You will be safer looking at the diagram in the link above (you have been warned!).
 
     [index.html] -- main container (links to CSS and Javascript)
 
