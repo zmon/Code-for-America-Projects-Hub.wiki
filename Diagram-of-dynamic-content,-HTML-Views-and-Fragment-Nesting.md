@@ -8,9 +8,9 @@ There are three functional layouts in the hub:
 
 All layouts are styled by CSS loaded in the main container: index.html. Some HTML fragments are reused among the three layouts. To help with targeting styling in different layouts each is wrapped in a div with unique class: .OK-hub-wrapper for Projects Hub, or OK-project-page-wrapper for Project Page and for Idea Page.
 
-Fragments diagram:
+Fragments diagram (as of April 2, 2015):
 
-https://cloud.githubusercontent.com/assets/10410203/6930687/229bd056-d7cb-11e4-9dc2-b8f78c3c99f5.png
+https://cloud.githubusercontent.com/assets/10410203/6975529/cf513230-d962-11e4-9269-228408ac220d.png
 
 Fragment confusing text description is below. 
 You will be safer looking at the diagram in the link above (you have been warned!).
