@@ -1,4 +1,4 @@
-The custom labels are used to label project repo issues, see: https://github.com/codeforkansascity/Code-for-America-Projects-Hub/issues/17 and in the project page progress section, see: http://codeforkc.org/Code-for-America-Projects-Hub/prototype/CfAprojectPage.htm
+The custom labels are used to label project repo issues, see: https://github.com/codeforkansascity/Code-for-America-Projects-Hub/issues/17 and in the Progress section of project page, see: http://codeforkc.org/Code-for-America-Projects-Hub/prototype/CfAprojectPage.htm
 
 
 
