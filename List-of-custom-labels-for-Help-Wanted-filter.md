@@ -1,4 +1,4 @@
-The custom labels are used to label project repo issues, see: https://github.com/codeforkansascity/Code-for-America-Projects-Hub/issues/17 and in the project page progress section, see: file:///C:/0K/Code%20for%20America/Projects%20Hub%20-%20Copy%20%285%29%20-%20project%20page%20CSS%20file%20is%20NOT%20linked%20to%20hub/CfAprojectPage.htm
+The custom labels are used to label project repo issues, see: https://github.com/codeforkansascity/Code-for-America-Projects-Hub/issues/17 and in the project page progress section, see: http://codeforkc.org/Code-for-America-Projects-Hub/prototype/CfAprojectPage.htm
 
 
 
