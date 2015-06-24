@@ -1,4 +1,4 @@
-### Current list
+### Current list of civic categories
 * Budget  
 * Community 
 * Culture 
